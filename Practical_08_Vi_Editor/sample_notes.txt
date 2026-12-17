@@ -1,0 +1,6 @@
+Linux Basics Course Code 312001
+Unit 4 covers the vi editor and shell fundamentals.
+The vi editor has three modes: Command mode, Input mode, and Line Editing mode.
+Navigation uses h, j, k, l and word keys w, b, e.
+Search patterns forward with / and backward with ?.
+Save and quit using :wq or discard changes with :q!.
