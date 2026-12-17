@@ -1,0 +1,8 @@
+Ubuntu Linux 24.04 LTS Server
+RedHat Enterprise Linux 9
+Fedora Workstation 41
+Debian GNU/Linux 12
+linux kernel supports ext4 filesystem
+MSBTE Course 312001 Linux Basics
+MSBTE Course 312004 Web Page Designing
+MSBTE Course 312303 Programming in C
