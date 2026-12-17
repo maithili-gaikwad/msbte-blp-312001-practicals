@@ -1,0 +1,10 @@
+Aarav,CO,88
+Riya,IF,92
+Omkar,CO,76
+Snehal,AI,95
+Priya,CO,88
+Kunal,IF,79
+Tanvi,AI,91
+Rohan,CO,84
+Meera,IF,86
+Dev,CO,72
